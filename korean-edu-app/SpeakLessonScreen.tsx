@@ -189,7 +189,7 @@ export default function SpeakLessonScreen({ onBack }: { onBack: () => void }) {
             {/* Footer / Interaction */}
             <View style={styles.footer}>
                 {accuracy !== null ? (
-                    <motion.View style={styles.resultContainer}>
+                    <View style={styles.resultContainer}>
                         <View style={styles.resultHeader}>
                             {accuracy >= 90 ? <CheckCircle2 color="#22C55E" size={40} /> : <AlertCircle color="#EAB308" size={40} />}
                             <Text style={[styles.accuracyText, { color: accuracy >= 90 ? '#22C55E' : '#EAB308' }]}>{accuracy}% Accuracy</Text>
@@ -198,7 +198,7 @@ export default function SpeakLessonScreen({ onBack }: { onBack: () => void }) {
                             <Text style={styles.nextButtonText}>Next Drill</Text>
                             <CheckCircle2 color="#fff" size={20} />
                         </TouchableOpacity>
-                    </motion.View>
+                    </View>
                 ) : (
                     <View style={styles.recordingContainer}>
                         <View style={styles.waveform}>
